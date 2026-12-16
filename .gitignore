@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+.directory
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+
+# Node (awesome-lint runs through npx)
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# Logs and temp files
+*.log
+*.tmp
+.cache/
+
+# Env and secrets
+.env
+.env.*

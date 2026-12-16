@@ -1,0 +1,8 @@
+# These sites block automated requests (HTTP 403) but were checked by hand in a browser.
+https://www.adobe.com/
+https://potrace.sourceforge.net
+https://inkscape.org
+https://icons8.com/lunacy
+https://designbundles.net
+https://www.creativefabrica.com
+https://express.adobe.com/
