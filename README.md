@@ -117,6 +117,7 @@ Every tool here was checked by hand and is live. Tools marked `(Open source)` ha
 - [Convertio](https://convertio.co/svg-converter/) - Online SVG converter for common image formats.
 - [ezgif SVG to PNG](https://ezgif.com/svg-to-png) - Quick online SVG to PNG rendering.
 - [resvg](https://github.com/linebender/resvg) - Fast and accurate SVG rendering library and CLI. (Open source)
+- [SnapShrink SVG to PNG](https://snapshrink-tools.pages.dev/svg-to-png) - Browser-based SVG to PNG converter that keeps transparency, with batches of up to 60 files.
 - [svg2pdf.js](https://github.com/yWorks/svg2pdf.js) - Convert SVG to PDF in the browser. (Open source)
 - [svgexport](https://github.com/piqnt/svgexport) - Command line SVG to PNG and JPEG exporter.
 
