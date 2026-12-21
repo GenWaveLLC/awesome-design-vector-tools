@@ -126,6 +126,7 @@ Every tool here was checked by hand and is live. Tools marked `(Open source)` ha
 - [Creative Fabrica](https://www.creativefabrica.com) - Marketplace for craft SVG files, fonts and graphics.
 - [Cricut Design Space](https://design.cricut.com) - Cricut's design and cutting software.
 - [Design Bundles](https://designbundles.net) - Marketplace for SVG cut files, clipart and laser designs.
+- [Free Bubble Letters](https://freebubbleletters.org/) - Turn text into single-layer or two-layer SVG cut files for Cricut and Silhouette.
 - [Hatch Embroidery](https://hatchembroidery.com) - Embroidery digitizing software.
 - [Ink/Stitch](https://inkstitch.org) - Inkscape extension for machine embroidery design. (Open source)
 - [LaserGRBL](https://lasergrbl.com) - Laser engraving software for GRBL controllers. (Open source)
