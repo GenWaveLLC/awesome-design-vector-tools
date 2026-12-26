@@ -109,6 +109,7 @@ Every tool here was checked by hand and is live. Tools marked `(Open source)` ha
 - [Get Waves](https://getwaves.io) - Generate SVG wave dividers.
 - [Haikei](https://haikei.app) - Generate SVG backgrounds, shapes and patterns.
 - [Hero Patterns](https://heropatterns.com) - Repeatable SVG background patterns.
+- [Pixel Sprig](https://copysprig.com/pixel-divider/) - Draw a 7×7 stamp and repeat it along a transparent SVG divider. (Open source)
 
 ## SVG Format Converters
 
